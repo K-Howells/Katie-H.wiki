@@ -20,4 +20,8 @@ Text for heading 3.
 
 [doc upload](https://github.com/K-Howells/Katie-H/blob/main/Upload%20doc%20to%20Git.docx)
 
+### Heading 3 with email link
+
+[327klh@gmail.com](mailto:327klh@gmail.com)
+
 
