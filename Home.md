@@ -16,4 +16,4 @@ Text for heading 3.
 --- | ---
 | my info | my decsc |
 
-Welcome to the Katie-H wiki!
+
