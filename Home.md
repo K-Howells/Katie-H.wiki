@@ -25,7 +25,7 @@ Text for heading 3.
 
 ## Heading 2 with link to image link
 
-[image link](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
+![image link](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
 
 ### Heading 3 with email link
 
