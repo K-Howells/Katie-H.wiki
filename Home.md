@@ -16,9 +16,9 @@ Text for heading 3.
 --- | ---
 | my info | my desc |
 
-## Heading 2 with link to image
+## Heading 2 with link to image link
 
-[doc upload](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
+[image link](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
 
 ### Heading 3 with email link
 
