@@ -1,3 +1,10 @@
+# Table of Contents Heading
+1.[My first topic](#Heading-1)
+
+2.[Another topic](#Heading-2)
+
+3.[A third topic](#Heading-3)
+
 # Heading 1
 
 Text for heading 1.
