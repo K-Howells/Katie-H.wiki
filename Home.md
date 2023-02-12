@@ -18,7 +18,7 @@ Text for heading 3.
 
 ## Heading 2 with link to image
 
-[doc upload](https://github.com/K-Howells/Katie-H/blob/main/Upload%20doc%20to%20Git.docx)
+[doc upload](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
 
 ### Heading 3 with email link
 
