@@ -23,7 +23,7 @@ Text for heading 3.
 --- | ---
 | my info | my desc |
 
-## Heading 2 with link to image link
+## Heading 2 with image 
 
 ![image link](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
 
