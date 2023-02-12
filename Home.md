@@ -14,9 +14,9 @@ Text for heading 3.
 
 | information text | description |
 --- | ---
-| my info | my decsc |
+| my info | my desc |
 
-## Heading 2 withlink to doc
+## Heading 2 with link to image
 
 [doc upload](https://github.com/K-Howells/Katie-H/blob/main/Upload%20doc%20to%20Git.docx)
 
