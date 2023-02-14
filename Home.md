@@ -5,6 +5,8 @@
 
 3.[A third topic](#Heading-3)
 
+4.[Way at the bottom](#Heading-6)
+
 # Heading 1
 
 Text for heading 1.
@@ -50,3 +52,7 @@ Reference-style:
 **This is bold stuff**
 _This is italics_
 
+
+[Skip back to the Top](#Table-of-Contents-Heading)
+
+###### Heading 6
