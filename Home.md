@@ -34,3 +34,6 @@ Text for heading 3.
 ## Heading 1 with infographic 
 
 ![png link](https://github.com/K-Howells/Katie-H/blob/main/Plant%20PNG.png)
+
+## Heading 2 with web page link 
+[I'm an inline-style link to Google](https://www.google.com)
