@@ -46,3 +46,7 @@ Reference-style:
 
 [logo]: https://github.com/K-Howells/Katie-H/blob/main/logo.png "Logo Title Text 2"
 
+### Heading 3 **BOLD** and _ITALIC_
+**This is bold stuff**
+_This is italics_
+
