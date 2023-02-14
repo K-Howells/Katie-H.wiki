@@ -31,6 +31,6 @@ Text for heading 3.
 
 [327klh@gmail.com](mailto:327klh@gmail.com)
 
-## Heading 1 with image 
+## Heading 1 with infographic 
 
-![image link](https://github.com/K-Howells/Katie-H/blob/main/image%20for%20git.png)
+![image link](https://github.com/K-Howells/Katie-H/blob/main/Plant%20Info.pdf)
