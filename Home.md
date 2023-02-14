@@ -35,5 +35,14 @@ Text for heading 3.
 
 ![png link](https://github.com/K-Howells/Katie-H/blob/main/Plant%20PNG.png)
 
-## Heading 2 with web page link 
+## Heading 2 with web page link and some logos
 [I'm an inline-style link to Google](https://www.google.com)
+
+Inline-style: 
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
+Reference-style: 
+![alt text][logo]
+
+[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
+
