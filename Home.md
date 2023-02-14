@@ -33,4 +33,4 @@ Text for heading 3.
 
 ## Heading 1 with infographic 
 
-![pdf link](https://github.com/K-Howells/Katie-H/blob/main/Plant%20Info.pdf)
+![png link](https://github.com/K-Howells/Katie-H/blob/main/Plant%20PNG.png)
